@@ -4,7 +4,7 @@ PREPARANDO EL EXAMEN FINAL
 Hola a tod@s
 
 Quitando festivos, queda cerca de 1 mes para hacer los exámenes finales presenciales en las aulas mentor, y
-tenéis que decir que día y hora que podéis hacerlo. 
+tenéis que decir que día y hora que podéis hacerlo hablando previamente con ellos. 
 
 Este documento es para organizar el examen final presencial de cisco. Sino lo hacemos con tiempo no dará tiempo
 a planificar las fechas. Hay que tenerlo  todo aprobado para poder hacer el examen.
