@@ -8,7 +8,7 @@ Hola a todos/as:
 
 A continuación, os detallo toda la información necesaria sobre el desarrollo, la estructura y las normas del examen final.
 
-> **Importante:** El examen tipo test se realizará en **NetAcad** y el examen práctico se contestará en el ordenador. Ambos exámenes se realizarán de forma presencial en el **Aula Mentor**. La encuesta de valoración puede completarse desde casa.
+> **Importante:** El examen se realizará en los ordenadores del aula mentor de forma presencial. El examen tipo test se realizará en **NetAcad** y el examen práctico enviará al tutor para su corrección. 
 
 ## 1. Requisitos y fechas
 * **Alumnos aptos:** Podrán presentarse al examen final quienes estén declarados como **aptos**, es decir, aquellos alumnos que hayan aprobado todos los exámenes, prácticas y actividades antes del **viernes previo a la semana de exámenes**. Ese mismo viernes se comunicará a las aulas la lista de alumnos habilitados.
